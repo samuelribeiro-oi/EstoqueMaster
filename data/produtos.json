@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1796140216409,
+    "nome": "caneca",
+    "preco": 300,
+    "quantidade": 45
+  },
+  {
+    "id": 1796140244328,
+    "nome": "bola",
+    "preco": 200,
+    "quantidade": 20
+  },
+  {
+    "id": 1796140416000,
+    "nome": "caneca",
+    "preco": 30,
+    "quantidade": 35
+  },
+  {
+    "id": 1796140585195,
+    "nome": "ssamul",
+    "preco": 20000,
+    "quantidade": 0
+  }
+]
