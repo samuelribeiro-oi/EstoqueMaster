@@ -25,6 +25,7 @@ Sistema de controle de estoque
 
 ## Estrutura do projeto
 
+```text
 EstoqueMaster/
 ├── data/
 │   └── produtos.json
@@ -39,6 +40,7 @@ EstoqueMaster/
 ├── package-lock.json
 ├── package.json
 └── README.md
+```
 
 ## Instalação
 
