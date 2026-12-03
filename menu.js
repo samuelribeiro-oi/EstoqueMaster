@@ -1,4 +1,3 @@
-
 const prompt = require("prompt-sync")()
 const estoque = require("./services/estoque")
 
