@@ -103,4 +103,4 @@ Os dados dos produtos são armazenados no arquivo:
 
 ## Desenvolvedores
 
-Samuel Ribeiro
+Samuel Ribeiro, Carlos Renan.
